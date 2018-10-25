@@ -8,7 +8,7 @@
   * - [x] Twitter
   * - [ ] AWS S3
   * - [ ] Google Cloud Pub-Sub
-  * - [ ] Storage Grid
+  * - [x] Storage Grid
 
 * [x] FileWatcher as core gateway
 * [x] Kubernetes configmaps as artifact locations for triggers
