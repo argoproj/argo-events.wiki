@@ -15,7 +15,7 @@
 * [ ] Tutorials on setting up pipelines
 * [x] Start gateway containers in correct order. Gateway transformer > gateway processor. Add readiness probe to gateway transformer
 * [x] Let user set extra environment variable for sensor pod
-* [ ] Asciinema recording for setup
+* [x] Asciinema recording for setup
 * [ ] Retry strategy for sensor and gateway
 * [x] If sensor is repeatable then deploy it as deployment else job
 * [x] Schedule for calendar gateway in standard cron format
