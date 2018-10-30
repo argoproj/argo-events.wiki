@@ -9,6 +9,7 @@
   * - [ ] AWS S3
   * - [ ] Google Cloud Pub-Sub
   * - [x] Storage Grid
+  * - [ ] Gitlab
 
 * [x] FileWatcher as core gateway
 * [x] Kubernetes configmaps as artifact locations for triggers
