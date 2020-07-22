@@ -19,6 +19,8 @@ The existing Gateway and EventSource CRs are merged into a single EventSource CR
 
 1. Delete the Gateway CR objects, the CRD and gateway controller.
 
+1. If you have installed v0.16.0, you need to delete the CRD `eventbuses.argoproj.io` which is incorrect CRD introduced in v0.16.0.
+
 ## Eventbus
 
 With v0.17.0, the events will flow over the eventbus (backed by NATS streaming) from the EventSource to the Sensor which means the `subscription` field in the sensor will have no effect. With introduction of eventbus, we are aiming to abstract away the complexity of subscriptions, but at the same time providing better stability and delivery guarantees.
